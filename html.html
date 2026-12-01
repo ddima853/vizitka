@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио - Дизайн и верстка</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <svg width="60" height="30" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 5H8L11 18L14 5H20L23 18L26 5H34L27 25H21L18 12L15 25H9L0 5Z" fill="#2c3e50"/>
+                    <path d="M33 5H41C47 5 52 8 52 15C52 22 47 25 41 25H33V5ZM41 20C44 20 46 18 46 15C46 12 44 10 41 10H39V20H41Z" fill="#2c3e50"/>
+                </svg>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#about">Об авторе</a></li>
+                    <li><a href="#portfolio">Работы</a></li>
+                    <li><a href="#process">Процесс</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-image">
+                <img src="image copy.png" alt="Дизайн и верстка">
+            </div>
+            <div class="hero-content">
+                <h1>Дизайн и верстка</h1>
+                <p>Lorem ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+                <a href="#contact" class="btn">Написать мне</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Обо мне</h2>
+            <p>Lorem ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container stats-container">
+            <div class="stat-item"><div class="stat-icon">40+</div><span>проектов</span></div>
+            <div class="stat-item"><div class="stat-icon">40+</div><span>проектов</span></div>
+            <div class="stat-item"><div class="stat-icon">40+</div><span>проектов</span></div>
+            <div class="stat-item"><div class="stat-icon">40+</div><span>проектов</span></div>
+            <div class="stat-item"><div class="stat-icon">40+</div><span>проектов</span></div>
+            <div class="stat-item"><div class="stat-icon">40+</div><span>проектов</span></div>
+        </div>
+    </section>
+
+    <section class="skills">
+        <div class="container skills-container">
+            <div class="skills-content">
+                <h2>Мои навыки</h2>
+                <div class="skill-bar">
+                    <span>Adobe Photoshop</span>
+                    <div class="progress-bg"><div class="progress-fill" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <span>Adobe Photoshop</span>
+                    <div class="progress-bg"><div class="progress-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <span>Adobe Photoshop</span>
+                    <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+                </div>
+            </div>
+            <div class="skills-image">
+                <img src="image.png" alt="Мужчина">
+            </div>
+        </div>
+    </section>
+
+    <section class="process" id="process">
+        <div class="container">
+            <h2>Как я работаю</h2>
+            <p>Lorem ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+            <div class="video-container">
+                <img src="image copy 3.png" alt="Код">
+                <div class="play-btn">
+                    <svg viewBox="0 0 24 24" fill="white" width="30px" height="30px">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <img src="image copy 6.png" alt="Мои работы" class="portfolio-full-img">
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Хотите веб-сайт?</h2>
+            <p>Lorem ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+            <form action="#" class="contact-form">
+                <div class="form-row">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш email" required>
+                </div>
+                <textarea placeholder="Сообщение" rows="5" required></textarea>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <h3>Иванов Иван</h3>
+                <p>&copy; 2018. Все права защищены.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/VK.com-logo.svg" alt="VK" style="filter: brightness(0) invert(1); width: 30px;"></a>
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/VK.com-logo.svg" alt="VK" style="filter: brightness(0) invert(1); width: 30px;"></a>
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/VK.com-logo.svg" alt="VK" style="filter: brightness(0) invert(1); width: 30px;"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
